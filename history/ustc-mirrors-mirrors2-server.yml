@@ -1,7 +1,7 @@
 url: https://mirrors.ustc.edu.cn/ubuntu-old-releases/
-status: down
-code: 403
-responseTime: 815
-lastUpdated: 2026-11-29T02:02:41.269Z
+status: up
+code: 200
+responseTime: 2449
+lastUpdated: 2026-11-29T03:27:54.095Z
 startTime: 2025-03-08T06:45:21.969Z
 generator: Upptime <https://github.com/upptime/upptime>
