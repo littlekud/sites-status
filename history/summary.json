@@ -14,7 +14,7 @@
     "timeDay": 1987,
     "timeWeek": 1866,
     "timeMonth": 1958,
-    "timeYear": 1810,
+    "timeYear": 1808,
     "dailyMinutesDown": {
       "2026-02-09": 48,
       "2026-06-06": 117
@@ -35,7 +35,7 @@
     "timeDay": 235,
     "timeWeek": 488,
     "timeMonth": 501,
-    "timeYear": 501,
+    "timeYear": 500,
     "dailyMinutesDown": {}
   },
   {
@@ -53,7 +53,7 @@
     "timeDay": 663,
     "timeWeek": 513,
     "timeMonth": 471,
-    "timeYear": 443,
+    "timeYear": 444,
     "dailyMinutesDown": {
       "2025-12-04": 18
     }
@@ -95,7 +95,7 @@
     "timeDay": 2327,
     "timeWeek": 1671,
     "timeMonth": 1953,
-    "timeYear": 2858,
+    "timeYear": 2859,
     "dailyMinutesDown": {
       "2025-12-10": 23,
       "2025-12-12": 20,
@@ -145,7 +145,7 @@
     "timeDay": 2210,
     "timeWeek": 1640,
     "timeMonth": 1925,
-    "timeYear": 2740,
+    "timeYear": 2737,
     "dailyMinutesDown": {
       "2025-12-05": 42,
       "2025-12-12": 20,
@@ -194,7 +194,7 @@
     "timeDay": 2063,
     "timeWeek": 1296,
     "timeMonth": 1819,
-    "timeYear": 2547,
+    "timeYear": 2544,
     "dailyMinutesDown": {
       "2025-12-23": 33,
       "2025-12-24": 46,
@@ -238,7 +238,7 @@
     "timeDay": 2727,
     "timeWeek": 1299,
     "timeMonth": 1526,
-    "timeYear": 2215,
+    "timeYear": 2212,
     "dailyMinutesDown": {
       "2025-12-05": 42,
       "2025-12-08": 31,
@@ -280,7 +280,7 @@
     "timeDay": 2208,
     "timeWeek": 1436,
     "timeMonth": 1432,
-    "timeYear": 2113,
+    "timeYear": 2110,
     "dailyMinutesDown": {
       "2025-12-15": 40,
       "2025-12-16": 21,
@@ -333,7 +333,7 @@
     "timeDay": 2418,
     "timeWeek": 1497,
     "timeMonth": 1634,
-    "timeYear": 1590,
+    "timeYear": 1586,
     "dailyMinutesDown": {
       "2026-02-22": 29,
       "2026-06-06": 144,
@@ -359,7 +359,7 @@
     "timeDay": 2963,
     "timeWeek": 3570,
     "timeMonth": 3953,
-    "timeYear": 3420,
+    "timeYear": 3422,
     "dailyMinutesDown": {
       "2025-12-25": 43,
       "2026-01-16": 21,
@@ -412,7 +412,7 @@
     "timeDay": 1035,
     "timeWeek": 1606,
     "timeMonth": 1790,
-    "timeYear": 1432,
+    "timeYear": 1429,
     "dailyMinutesDown": {
       "2026-02-21": 18,
       "2026-02-22": 20,
@@ -443,7 +443,7 @@
     "timeDay": 336,
     "timeWeek": 297,
     "timeMonth": 298,
-    "timeYear": 894,
+    "timeYear": 896,
     "dailyMinutesDown": {
       "2025-12-07": 69,
       "2025-12-09": 44,
@@ -489,11 +489,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/mirrors.cernet.edu.cn.ico",
     "slug": "mirror-z-302-service-ubuntu",
     "status": "up",
-    "uptime": "97.96%",
+    "uptime": "97.97%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "95.92%",
-    "uptimeMonth": "97.96%",
-    "uptimeYear": "97.96%",
+    "uptimeMonth": "97.97%",
+    "uptimeYear": "97.97%",
     "time": 3056,
     "timeDay": 2386,
     "timeWeek": 3145,
