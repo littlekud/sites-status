@@ -456,24 +456,24 @@
     "url": "https://mirrors.cernet.edu.cn/ubuntu/",
     "icon": "https://icons.duckduckgo.com/ip3/mirrors.cernet.edu.cn.ico",
     "slug": "mirror-z-302-service-ubuntu",
-    "status": "down",
-    "uptime": "98.66%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.27%",
-    "uptimeYear": "98.66%",
-    "time": 3139,
-    "timeDay": 2390,
-    "timeWeek": 3119,
-    "timeMonth": 3121,
-    "timeYear": 3139,
+    "status": "up",
+    "uptime": "98.05%",
+    "uptimeDay": "69.31%",
+    "uptimeWeek": "95.62%",
+    "uptimeMonth": "98.27%",
+    "uptimeYear": "98.05%",
+    "time": 3108,
+    "timeDay": 1917,
+    "timeWeek": 2910,
+    "timeMonth": 3070,
+    "timeYear": 3108,
     "dailyMinutesDown": {
       "2026-11-24": 205,
       "2026-11-28": 265,
       "2026-11-27": 66,
       "2026-11-29": 80,
       "2026-12-19": 317,
-      "2026-12-31": 1
+      "2026-12-31": 442
     }
   }
 ]
